@@ -194,7 +194,7 @@ GEM
       prettyprint
     prettyprint (0.2.1)
     prism (2.1.0)
-    puma (8.0.2)
+    puma (8.1.4)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.2.9)
@@ -375,7 +375,7 @@ DEPENDENCIES
   factory_bot_rails
   jbuilder
   pg (~> 1.6)
-  puma (~> 8.0)
+  puma (~> 8.1)
   rails (~> 8.1.4)
   rspec
   rspec-rails (~> 8.1.0)
