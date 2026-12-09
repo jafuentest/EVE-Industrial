@@ -7,7 +7,7 @@ ruby '3.3.13'
 gem 'rails', '~> 8.1.4'
 
 # Use postgresql as the database for Active Record
-gem 'pg', '~> 1.6'
+gem 'pg', '~> 1.7'
 # Use the Puma web server [https://github.com/puma/puma]
 gem 'puma', '~> 8.1'
 # Use Sass to process CSS
