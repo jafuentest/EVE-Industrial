@@ -9,7 +9,7 @@ gem 'rails', '~> 8.1.4'
 # Use postgresql as the database for Active Record
 gem 'pg', '~> 1.7'
 # Use the Puma web server [https://github.com/puma/puma]
-gem 'puma', '~> 8.1'
+gem 'puma', '~> 8.2'
 # Use Sass to process CSS
 # gem 'sassc-rails'
 # Turbolinks makes navigating your web application faster. Read more: https://github.com/turbolinks/turbolinks
